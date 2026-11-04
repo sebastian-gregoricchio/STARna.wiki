@@ -1,6 +1,7 @@
 [![Snakemake](https://img.shields.io/badge/snakemake-≥7.24.0-brightgreen.svg)](https://snakemake.github.io)
 ![release](https://img.shields.io/github/v/release/sebastian-gregoricchio/STARna)
 [![license](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://sebastian-gregoricchio.github.io/STARna/LICENSE.md/LICENSE)
+[![DOI-Zenodo](https://zenodo.org/badge/DOI/10.5281/zenodo.23166546.svg)](https://doi.org/10.5281/zenodo.23166546)
 [![forks](https://img.shields.io/github/forks/sebastian-gregoricchio/STARna?style=social)](https://github.com/sebastian-gregoricchio/STARna/fork)
 <!-- ![update](https://badges.pufler.dev/updated/sebastian-gregoricchio/STARna)
 ![visits](https://badges.pufler.dev/visits/sebastian-gregoricchio/STARna)
