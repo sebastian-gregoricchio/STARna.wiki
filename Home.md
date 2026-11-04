@@ -8,7 +8,7 @@
 ![downloads](https://img.shields.io/github/downloads/sebastian-gregoricchio/STARna/total.svg)--->
 
 
-Welcome to the Wiki documentation of the `STARna` pipeline! [<img src="https://raw.githubusercontent.com/sebastian-gregoricchio/STARna/main/resources/STARna_logo.svg" align="right" height = 300/>](https://sebastian-gregoricchio.github.io/STARna)]
+Welcome to the Wiki documentation of the `STARna` pipeline! [<img src="https://raw.githubusercontent.com/sebastian-gregoricchio/STARna/main/resources/STARna_logo.svg" align="right" height = 300/>](https://sebastian-gregoricchio.github.io/STARna)
 
 `STARna` is a Snakemake pipeline for the mapping and the read counting of RNA-seq data by means of [STAR](https://github.com/alexdobin/STAR). It takes raw fastq files (both paired- and single-end), trims them, maps them on a reference genome and returns ready-to-use count matrices, together with the quality controls of the whole process. The gene index of the reference genome is built by the pipeline itself whenever it is not available yet.
 
